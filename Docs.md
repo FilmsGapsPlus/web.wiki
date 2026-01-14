@@ -1,10 +1,10 @@
-## 📘 **Documentación API – AnusDBs**
+📘 **Documentación API – AnusDBS**
 
 API REST para obtener información de películas, series, canales **y descargar videos** de redes sociales en formato JSON.
 
 **URL base**  
 ```
-https://anusdbs.onrender.com/
+https://anusdbs.onrender.com
 ```
 
 ---
@@ -85,7 +85,7 @@ Ejemplos:
 https://anusdbs.onrender.com/api/channels/iso/us?apikey={APIKEY}
 ```  
 ```
-https://anusdbs.onrender.com/api/channels/iso/do?apikey={APIKEY}
+https://anusdbs.onrender.com/api/channels/iso/pr?apikey={APIKEY}
 ```
 
 ---
@@ -104,7 +104,7 @@ https://anusdbs.onrender.com/api/channels/iso/do?apikey={APIKEY}
 
 | Parámetro | Tipo    | Por defecto | Descripción                                      |
 |-----------|---------|-------------|--------------------------------------------------|
-| cache     | boolean | true        | `true` → usa caché si existe / `false` → fuerza descarga nueva |
+| cache     | boolean | true        | `true` → usa caché si existe / `false` → fuerza enlace de descarga nuevo |
 
 **Ejemplos reales:**
 
@@ -115,11 +115,11 @@ https://anusdbs.onrender.com/v2/api/download/tt?url=https://www.tiktok.com/@usua
 https://anusdbs.onrender.com/v2/api/download/ig?url=https://www.instagram.com/reel/CzAbCdEfGhI
 ```
 ```
-[https://anusdbs.onrender.com/v2/api/download/yt?urlhttps://youtu.be/dQw4w9WgXcQ?cache=false](https://anusdbs.onrender.com/v2/api/download/yt?url=https://youtu.be/dQw4w9WgXcQ?cache=false)
+https://anusdbs.onrender.com/v2/api/download/yt?urlhttps://youtu.be/dQw4w9WgXcQ?cache=false
 ```
 
 > [!TIP]  
-> Usa `cache=false` cuando necesites la versión más reciente del video.
+> Usa `cache=false` cuando necesites el enlace de descarga más reciente del video.
 
 ---
 
